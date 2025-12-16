@@ -22,7 +22,7 @@ body{
 form{
     background-color: white;
     width: 350px;
-    height: 240px;
+    height: 240px; 
     margin-top: 260px;
 }
 h1{
@@ -104,7 +104,8 @@ button{
     .weather{
         margin: 0 auto;
         display: block;
-        width: fit-content; /* This is very very important */
+        width: fit-content; /* This is very very important - 
+        Shrink to content size */
     }
     form{
         margin-top: 40px;
