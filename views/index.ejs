@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeatherAPI</title>
+</head>
+<body>
+    <%- include("partials/header.ejs")%>
+    <div class="weather">
+    <form action="/submit" method="POST">
+        <div class="weather-box">
+        <h1 class="title"> Weather App</h1>
+        <hr>
+        <div class="form">
+        <input type="text" name="city" placeholder="Enter a city" required>
+        <button type="submit">Get Weather Temperature</button>
+        </div>
+        </div>
+    </form>
+
+    <div class="answer">
+        <h1>Weather App</h1>
+        <hr>
+        <img class="icon-1" src="images/cloud-icon.svg">
+        <% if (locals.data) {%>
+            <h2 class="temp"><%= data.current_weather.temperature %> °C</h2>
+            <h2 class="city-icon"><i class="fa-solid fa-location-dot" style="color: grey;"></i><%=city%></h2>
+            <hr class="second-hr">
+            <h2 class="wind">Windspeed:<%= data.current_weather.windspeed %>°C</h2>
+        
+        <%}%>
+
+        <% if(locals.error) {%>
+            <h2 class="error"><%=error%> </h2>
+            <img class="emoji" src="images/emoji-2.gif">
+        <%}%>
+        </div>
+    </div>
+</body>
+</html>

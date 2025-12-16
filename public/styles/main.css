@@ -1,0 +1,116 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+body{
+    /*justify-content: center;   /* horizontal */
+    /*align-items: center;*/ 
+    /*text-align: center;*/
+    /*margin-top: 200px; */
+    background-color: rgb(12, 138, 241);
+}
+.weather{
+    display: flex;
+    margin-top: 60px;
+    gap: 50px;
+    justify-content: center;
+    /* margin-left: 290px;
+    margin-top: 50px; */
+}
+form{
+    background-color: white;
+    width: 350px;
+    height: 240px;
+    margin-top: 260px;
+}
+h1{
+    font-size: 20px;
+    color: rgb(12, 138, 241);
+    font-weight: bold;
+    text-align: center;
+    padding-top: 20px;
+}
+input{
+    font-size: 15px;
+    padding: 11px 40px;
+    margin: 30px 0px;
+}
+button{
+    background-color: rgb(12, 138, 241);
+    padding: 13px 40px;
+    color: white;
+    font-size: 15px;
+    border: none;
+    border-radius: 5px;
+}
+.title{
+    margin-bottom: 10px;
+}
+.weather-box{
+    margin: 0px;
+}
+.form{
+    margin-left: 50px;
+}
+.answer{
+    background-color: white;
+    width: 350px;
+    height: 500px; 
+}
+.answer h1{
+    padding-bottom: 10px;
+}
+.temp{
+    font-size: 50px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+}
+.city-icon{
+    font-weight: bold;
+    padding: 20px 0px;
+    display: flex;
+    justify-content: center;
+}
+.city-icon i{
+    padding: 0px 5px;
+}
+.icon-1{
+    margin: 40px 70px 10px 70px;
+    width: 200px;
+    height: 150px;
+}
+.second-hr{
+    margin-top: 80px;
+}
+.wind{
+    display: flex;
+    justify-content: center;
+    font-size: 12px;
+    margin-top: 10px;
+}
+.error{
+    margin-top: 40px;
+    text-align: center;
+}
+.emoji{
+    margin-left: 130px;
+    width: 75px;
+    height: 75px;
+}
+@media (max-width: 700px) {
+    .weather{
+        margin: 0 auto;
+        display: block;
+        width: fit-content; /* This is very very important */
+    }
+    form{
+        margin-top: 40px;
+    }
+    .answer{
+        margin-top: 40px;
+        margin-bottom: 20px;
+    }
+}
