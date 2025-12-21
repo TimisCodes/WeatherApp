@@ -5,11 +5,12 @@ import { fileURLToPath } from "url";
 import { dirname } from "path";
 
 const app = express();
-const port = 3000;
+const port = process.env.PORT || 3000;
 const __dirname = dirname(fileURLToPath(import.meta.url));
 app.set("views", __dirname + "/views")
 app.use(bodyParser.urlencoded({ extended: true}));
 app.use(express.static("public"))
+app.set("view engine", "ejs");
 
 
 app.get("/", async (req, res)=>{
