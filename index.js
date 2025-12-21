@@ -14,21 +14,21 @@ app.set("view engine", "ejs");
 
 
 app.get("/", async (req, res)=>{
-    res.render("index.ejs")
+    res.render("index")
 })
 app.post("/submit", async (req, res)=>{
     try{
         console.log(req.body);
         const city = req.body["city"];
         if(!city){
-           return res.render("index.ejs", {
+           return res.render("index", {
                 error: "Enter a city here"
             })
         }
         const geoResponse = await axios.get(`https://geocoding-api.open-meteo.com/v1/search?name=${city}&count=1`);
 
         if(!geoResponse.data.results){
-           return res.render("index.ejs", {
+           return res.render("index", {
                 error: "City not found"
             })
         }
@@ -40,16 +40,16 @@ app.post("/submit", async (req, res)=>{
 
         const result = response.data;
 
-        res.render("index.ejs", {
+        res.render("index", {
             data: result,
             city
         })
     }
     catch(error){
-        console.error("index.ejs", {
+        console.error("index", {
             error: "No weather data can be found"
         });
-        res.render("index.ejs", {
+        res.render("index", {
             error: "No Internet Found"
         })
     }
